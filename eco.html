@@ -1,0 +1,115 @@
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>🌍 Écoconception • GeminiWeb</title>
+<meta name="description" content="Guide pratique d'écoconception web">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌍</text></svg>">
+</head>
+<body>
+<nav id="top-nav">
+<a href="#main" class="skip-link">[Aller au contenu]</a>
+<ul>
+<li><a href="index.html">Accueil</a></li>
+<li><a href="manifesto.html">Manifeste</a></li>
+<li><a href="tools.html">Outils</a></li>
+<li><a href="eco.html" aria-current="page">Écoconception</a></li>
+<li><a href="about.html">À propos</a></li>
+</ul>
+</nav>
+
+<main id="main">
+<header>
+<h1>🌍 Écoconception Web</h1>
+<p class="subtitle">Guide pratique pour réduire l'impact environnemental</p>
+</header>
+
+<article>
+<section>
+<h2>Les Bases</h2>
+<p>L'écoconception web vise à <strong>minimiser l'impact environnemental</strong> des sites internet tout au long de leur cycle de vie.</p>
+</section>
+
+<section>
+<h2>Les 5 Règles d'Or</h2>
+<ol>
+<li><strong>Réduire</strong> - Moins de données, moins de requêtes</li>
+<li><strong>Recycler</strong> - Réutiliser le code, les assets</li>
+<li><strong>Réparer</strong> - Maintenir plutôt que remplacer</li>
+<li><strong>Repenser</strong> - Questionner chaque fonctionnalité</li>
+<li><strong>Refuser</strong> - Dire non aux gadgets inutiles</li>
+</ol>
+</section>
+
+<section>
+<h2>Checklist Concrète</h2>
+<form id="eco-checklist">
+<fieldset>
+<legend>Vérifiez votre site</legend>
+<label><input type="checkbox" name="check1"> Poids total < 500KB</label>
+<label><input type="checkbox" name="check2"> Moins de 10 requêtes HTTP</label>
+<label><input type="checkbox" name="check3"> Images optimisées (WebP/AVIF)</label>
+<label><input type="checkbox" name="check4"> Police système par défaut</label>
+<label><input type="checkbox" name="check5"> Pas de vidéos auto-play</label>
+<label><input type="checkbox" name="check6"> Cache configuré</label>
+<label><input type="checkbox" name="check7"> Compression GZIP/Brotli</label>
+<label><input type="checkbox" name="check8"> HTML/CSS/JS minifié</label>
+<label><input type="checkbox" name="check9"> Pas de trackers tiers</label>
+<label><input type="checkbox" name="check10"> Mode sombre natif</label>
+</fieldset>
+<button type="button" onclick="calculateScore()">Calculer mon score</button>
+<output id="score-result"></output>
+</form>
+</section>
+
+<section>
+<h2>Chiffres Chocs</h2>
+<table>
+<caption>Impact environnemental du numérique</caption>
+<tr><th>Secteur</th><th>% Émissions mondiales</th><th>Tendance</th></tr>
+<tr><td>Numérique global</td><td>3.7%</td><td>+ 9%/an</td></tr>
+<tr><td>Data centers</td><td>1%</td><td>Stable</td></tr>
+<tr><td>Réseaux</td><td>1.5%</td><td>↑ avec la 5G</td></tr>
+<tr><td>Terminaux</td><td>1.2%</td><td>↓ avec recyclage</td></tr>
+</table>
+</section>
+
+<section>
+<h2>Ressources</h2>
+<ul>
+<li><a href="https://ecoresponsable.numerique.gouv.fr/">Guide gouvernemental français</a></li>
+<li><a href="https://www.greenit.fr/">Collectif Green IT</a></li>
+<li><a href="https://solar.lowtechmagazine.com/">Low-Tech Magazine</a></li>
+<li><a href="https://www.ecoindex.fr/">Calculateur EcoIndex</a></li>
+</ul>
+</section>
+</article>
+</main>
+
+<footer>
+<p><strong>Guide d'écoconception web</strong> • Version pratique</p>
+<p><a href="#main">↑ Haut de page</a> • <a href="index.html">← Retour à l'accueil</a></p>
+</footer>
+
+<script>
+function calculateScore() {
+    const checkboxes = document.querySelectorAll('#eco-checklist input[type="checkbox"]:checked');
+    const score = checkboxes.length;
+    const total = 10;
+    const percent = (score / total) * 100;
+    
+    let message = `Score : ${score}/${total} (${percent}%) - `;
+    if (score >= 9) message += 'Excellent ! Votre site est écologique.';
+    else if (score >= 6) message += 'Bien, mais peut encore progresser.';
+    else message += 'À améliorer, consultez nos conseils.';
+    
+    document.getElementById('score-result').textContent = message;
+}
+</script>
+</body>
+</html>
+'@ | Out-File -FilePath "eco.html" -Encoding UTF8

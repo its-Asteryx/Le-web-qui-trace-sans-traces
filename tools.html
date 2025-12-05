@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>🛠️ Outils • GeminiWeb</title>
+<meta name="description" content="Outils pour développer un web léger et respectueux">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛠️</text></svg>">
+</head>
+<body>
+<nav id="top-nav">
+<a href="#main" class="skip-link">[Aller au contenu]</a>
+<ul>
+<li><a href="index.html">Accueil</a></li>
+<li><a href="manifesto.html">Manifeste</a></li>
+<li><a href="tools.html" aria-current="page">Outils</a></li>
+<li><a href="eco.html">Écoconception</a></li>
+<li><a href="about.html">À propos</a></li>
+</ul>
+</nav>
+
+<main id="main">
+<header>
+<h1>🛠️ Outils pour un Web Léger</h1>
+<p class="subtitle">Les meilleurs outils pour développer sobrement</p>
+</header>
+
+<article>
+<section>
+<h2>Analyse et Mesure</h2>
+<table>
+<caption>Outils d'audit écologique</caption>
+<tr><th>Outil</th><th>Type</th><th>Usage</th><th>Poids</th></tr>
+<tr><td><a href="https://web.dev/measure/">Lighthouse</a></td><td>Audit</td><td>Performance, SEO, Accessibilité</td><td>Intégré Chrome</td></tr>
+<tr><td><a href="https://www.websitecarbon.com/">Website Carbon</a></td><td>Calculateur</td><td>Empreinte CO2 des sites</td><td>Site web</td></tr>
+<tr><td><a href="https://ecoindex.fr/">EcoIndex</a></td><td>Analyse</td><td>Score écologique français</td><td>Service en ligne</td></tr>
+<tr><td><a href="https://httparchive.org/">HTTP Archive</a></td><td>Statistiques</td><td>Évolution du web</td><td>Base de données</td></tr>
+</table>
+</section>
+
+<section>
+<h2>Développement</h2>
+<article>
+<h3>Frameworks ultra-légers</h3>
+<ul>
+<li><strong><a href="https://picocss.com/">Pico.css</a></strong> - CSS minimaliste (10KB)</li>
+<li><strong><a href="https://watercss.kognise.dev/">Water.css</a></strong> - CSS sans classe (2KB)</li>
+<li><strong><a href="https://simplecss.org/">Simple.css</a></strong> - CSS pour blogs (3KB)</li>
+<li><strong><a href="https://milligram.io/">Milligram</a></strong> - Framework minimal (2KB)</li>
+</ul>
+</article>
+
+<article>
+<h3>Optimisation d'images</h3>
+<ul>
+<li><strong><a href="https://squoosh.app/">Squoosh</a></strong> - Compression en ligne</li>
+<li><strong><a href="https://tinypng.com/">TinyPNG</a></strong> - Compression PNG/WebP</li>
+<li><strong><a href="https://sharp.pixelplumbing.com/">Sharp</a></strong> - Node.js (très rapide)</li>
+<li><strong><a href="https://imagemagick.org/">ImageMagick</a></strong> - Ligne de commande</li>
+</ul>
+</article>
+
+<article>
+<h3>Minification</h3>
+<pre><code># HTML
+html-minifier --collapse-whitespace index.html
+
+# CSS
+cssnano style.css style.min.css
+
+# JavaScript (optionnel)
+terser script.js -o script.min.js</code></pre>
+</article>
+</section>
+
+<section>
+<h2>Hébergement Vert</h2>
+<table>
+<caption>Hébergeurs écologiques certifiés</caption>
+<tr><th>Hébergeur</th><th>Pays</th><th>Énergie</th><th>Prix départ</th></tr>
+<tr><td><a href="https://infomaniak.com/">Infomaniak</a></td><td>CH</td><td>100% renouvelable</td><td>4.50€/mois</td></tr>
+<tr><td><a href="https://www.gandi.net/">Gandi</a></td><td>FR</td><td>Électricité verte</td><td>3.50€/mois</td></tr>
+<tr><td><a href="https://alwaysdata.com/">AlwaysData</a></td><td>FR</td><td>Contrat vert</td><td>Gratuit (limité)</td></tr>
+<tr><td><a href="https://www.ex2.com/">EX2</a></td><td>US</td><td>Solaire + éolien</td><td>$2.50/mois</td></tr>
+</table>
+</section>
+
+<section>
+<h2>Navigation Alternative</h2>
+<article>
+<h3>Navigateurs texte</h3>
+<ul>
+<li><strong>w3m</strong> - Très léger, support CSS basique</li>
+<li><strong>links/lynx</strong> - Historiques, très stables</li>
+<li><strong>browsh</strong> - Affiche le web en terminal</li>
+</ul>
+</article>
+
+<article>
+<h3>Commandes utiles</h3>
+<pre><code># Télécharger une page
+curl -s https://example.com | w3m -T text/html
+
+# Analyser les en-têtes
+curl -I https://example.com
+
+# Mesurer le temps de réponse
+time curl -s -o /dev/null https://example.com
+
+# Voir toutes les requêtes
+curl -s https://example.com | grep -o 'src="[^"]*"'</code></pre>
+</article>
+</section>
+
+<section>
+<h2>Kit de Démarrage</h2>
+<details>
+<summary>Voir le template HTML minimal</summary>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="fr"&gt;
+&lt;head&gt;
+&lt;meta charset="UTF-8"&gt;
+&lt;meta name="viewport" content="width=device-width,initial-scale=1"&gt;
+&lt;title&gt;Titre court et pertinent&lt;/title&gt;
+&lt;meta name="description" content="Description précise en 160 caractères"&gt;
+&lt;style&gt;
+/* CSS minimal inline */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { 
+    font-family: sans-serif; 
+    line-height: 1.6; 
+    max-width: 800px; 
+    margin: 0 auto; 
+    padding: 20px; 
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;header&gt;
+&lt;h1&gt;Titre principal&lt;/h1&gt;
+&lt;/header&gt;
+&lt;main&gt;
+&lt;article&gt;
+&lt;p&gt;Contenu sémantique et utile.&lt;/p&gt;
+&lt;/article&gt;
+&lt;/main&gt;
+&lt;footer&gt;
+&lt;p&gt;© 2025 - Licence libre&lt;/p&gt;
+&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+</details>
+
+<details>
+<summary>Voir le .htaccess optimisé</summary>
+<pre><code># Compression
+AddOutputFilterByType DEFLATE text/html text/css text/javascript
+
+# Cache
+ExpiresActive On
+ExpiresByType text/css "access plus 1 year"
+ExpiresByType text/html "access plus 1 month"
+
+# Sécurité
+Header set X-Content-Type-Options "nosniff"
+Header set X-Frame-Options "DENY"
+
+# Redirections propres
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]</code></pre>
+</details>
+</section>
+
+<section>
+<h2>Calculateur de Poids</h2>
+<form id="weight-calculator">
+<fieldset>
+<legend>Estimer le poids de votre site</legend>
+<label for="pages">Nombre de pages HTML :</label>
+<input type="number" id="pages" name="pages" min="1" max="1000" value="10">
+
+<label for="css">Taille CSS (KB) :</label>
+<input type="range" id="css" name="css" min="1" max="500" value="50">
+<output id="css-output" for="css">50KB</output>
+
+<label for="js">Taille JavaScript (KB) :</label>
+<select id="js" name="js">
+<option value="0">0 (recommandé)</option>
+<option value="10">10KB (léger)</option>
+<option value="100">100KB (moyen)</option>
+<option value="500">500KB (lourd)</option>
+</select>
+
+<label for="images">Images moyennes/page (KB) :</label>
+<input type="range" id="images" name="images" min="0" max="1000" value="200">
+<output id="images-output" for="images">200KB</output>
+
+<button type="button" onclick="calculateWeight()">Calculer</button>
+</fieldset>
+
+<div id="weight-results" hidden>
+<h3>Résultats</h3>
+<p id="total-weight"></p>
+<p id="visitor-impact"></p>
+<p id="optimization-tips"></p>
+</div>
+</form>
+</section>
+</article>
+</main>
+
+<footer>
+<p><strong>Boîte à outils du web léger</strong> • Mis à jour décembre 2025</p>
+<p><a href="#main">↑ Haut de page</a> • <a href="index.html">← Retour à l'accueil</a></p>
+</footer>
+
+<script>
+// Gestion des ranges
+['css', 'images'].forEach(id => {
+    document.getElementById(id).addEventListener('input', function() {
+        document.getElementById(id + '-output').textContent = this.value + 'KB';
+    });
+});
+
+function calculateWeight() {
+    const pages = parseInt(document.getElementById('pages').value);
+    const css = parseInt(document.getElementById('css').value);
+    const js = parseInt(document.getElementById('js').value);
+    const images = parseInt(document.getElementById('images').value);
+    
+    const htmlPerPage = 5; // KB moyen
+    const total = pages * (htmlPerPage + images) + css + js;
+    const perVisitor = htmlPerPage + images + (css / pages) + (js / pages);
+    
+    document.getElementById('total-weight').textContent = 
+        `📦 Poids total estimé : ${total.toLocaleString()} KB (${(total/1000).toFixed(1)} MB)`;
+    
+    document.getElementById('visitor-impact').textContent = 
+        `👤 Par visiteur : ${perVisitor.toFixed(0)} KB`;
+    
+    let tips = '💡 Conseils : ';
+    if (images > 100) tips += 'Optimisez les images. ';
+    if (js > 50) tips += 'Réduisez le JavaScript. ';
+    if (css > 30) tips += 'Minifiez le CSS. ';
+    if (total < 1000) tips += 'Bravo, votre site est léger !';
+    
+    document.getElementById('optimization-tips').textContent = tips;
+    document.getElementById('weight-results').hidden = false;
+}
+</script>
+</body>
+</html>

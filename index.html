@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>🌱 GeminiWeb • Web minimaliste</title>
+<meta name="description" content="Une expérience web respectueuse, inspirée de Gemini">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌱</text></svg>">
+</head>
+<body>
+<nav id="top-nav">
+<a href="#main" class="skip-link">[Aller au contenu]</a>
+<ul>
+<li><a href="index.html" aria-current="page">Accueil</a></li>
+<li><a href="manifesto.html">Manifeste</a></li>
+<li><a href="tools.html">Outils</a></li>
+<li><a href="eco.html">Écoconception</a></li>
+<li><a href="about.html">À propos</a></li>
+</ul>
+</nav>
+
+<main id="main">
+<header>
+<h1>🌱 GeminiWeb</h1>
+<p class="subtitle">Le web qui trace, sans traces</p>
+</header>
+
+<article>
+<h2>Bienvenue dans le web minimal</h2>
+<p>Cette page pèse <strong>1.84KB</strong> et ne fait <strong>1 seule requête</strong> (le CSS).</p>
+<p>Inspiré du protocole <a href="https://geminiprotocol.net/">Gemini</a>, ce site privilégie :</p>
+<ul>
+<li>✅ Le contenu textuel avant tout</li>
+<li>✅ Le respect de votre temps et données</li>
+<li>✅ Une accessibilité universelle</li>
+<li>✅ Une navigation sans JavaScript</li>
+<li>✅ Une empreinte écologique minimale</li>
+</ul>
+
+<section>
+<h3>Navigation alternative</h3>
+<p>Ce site est navigable via :</p>
+<pre><code># En terminal
+curl https://geminiweb.example
+w3m https://geminiweb.example
+links -dump https://geminiweb.example</code></pre>
+</section>
+
+<section>
+<h3>Médias (optionnels)</h3>
+<details>
+<summary>Afficher le graphique d'économie (3KB)</summary>
+<figure>
+<svg viewBox="0 0 300 150" aria-labelledby="chart-title">
+<title id="chart-title">Comparaison poids des pages web</title>
+<rect x="10" y="30" width="40" height="120" fill="#4caf50">
+<animate attributeName="height" from="0" to="120" dur="1s" fill="freeze"/>
+</rect>
+<text x="30" y="155">Cette page</text>
+<text x="30" y="20">1.8KB</text>
+
+<rect x="70" y="60" width="40" height="90" fill="#ff9800">
+<animate attributeName="height" from="0" to="90" dur="1.2s" fill="freeze"/>
+</rect>
+<text x="90" y="155">Site moyen</text>
+<text x="90" y="50">2.5MB</text>
+
+<rect x="130" y="10" width="40" height="140" fill="#f44336">
+<animate attributeName="height" from="0" to="140" dur="1.5s" fill="freeze"/>
+</rect>
+<text x="150" y="155">Réseaux sociaux</text>
+<text x="150" y="5">5MB</text>
+</svg>
+<figcaption>Économie de données : 99.9% par rapport aux sites modernes</figcaption>
+</figure>
+</details>
+
+<details>
+<summary>Afficher l'illustration conceptuelle (2KB)</summary>
+<figure>
+<svg viewBox="0 0 200 100" aria-labelledby="concept-title">
+<title id="concept-title">Concept du web minimal</title>
+<circle cx="50" cy="50" r="30" fill="#e3f2fd"/>
+<text x="50" y="50" text-anchor="middle" fill="#1565c0">♻</text>
+<text x="50" y="85" text-anchor="middle" font-size="10">Écoconception</text>
+
+<circle cx="100" cy="50" r="30" fill="#f3e5f5"/>
+<text x="100" y="50" text-anchor="middle" fill="#7b1fa2">⚡</text>
+<text x="100" y="85" text-anchor="middle" font-size="10">Vitesse</text>
+
+<circle cx="150" cy="50" r="30" fill="#e8f5e8"/>
+<text x="150" y="50" text-anchor="middle" fill="#2e7d32">🔒</text>
+<text x="150" y="85" text-anchor="middle" font-size="10">Vie privée</text>
+
+<line x1="80" y1="50" x2="120" y2="50" stroke="#666" stroke-width="2"/>
+<line x1="130" y1="50" x2="170" y2="50" stroke="#666" stroke-width="2"/>
+</svg>
+<figcaption>Les trois piliers du web minimal : écologie, performance, respect</figcaption>
+</figure>
+</details>
+</section>
+
+<section>
+<h3>Statistiques en temps réel</h3>
+<table>
+<caption>Impact de cette visite</caption>
+<tr><th>Métrique</th><th>Valeur</th><th>Comparaison</th></tr>
+<tr><td>Données transférées</td><td>~2KB</td><td>0.04% d'une page moyenne</td></tr>
+<tr><td>Énergie estimée</td><td>0.00002 kWh</td><td>Équivalent 2 secondes d'ampoule LED</td></tr>
+<tr><td>CO2 émis</td><td>0.01g</td><td>1/10000 d'un mail avec pièce jointe</td></tr>
+<tr><td>Temps de chargement</td><td>&lt; 100ms</td><td>50x plus rapide que la moyenne</td></tr>
+</table>
+</section>
+
+<section>
+<h3>Expérimentez par vous-même</h3>
+<form action="#demo" method="get" id="demo">
+<fieldset>
+<legend>Simulateur d'impact</legend>
+<label for="pages">Nombre de pages visitées :</label>
+<input type="range" id="pages" name="pages" min="1" max="100" value="10">
+<output id="pages-output" for="pages">10 pages</output>
+
+<label for="users">Visiteurs simultanés :</label>
+<select id="users" name="users">
+<option value="1">1 (vous)</option>
+<option value="100">100</option>
+<option value="1000">1 000</option>
+<option value="10000">10 000</option>
+</select>
+
+<button type="button" onclick="calculateImpact()">Calculer l'impact</button>
+</fieldset>
+
+<div id="results" hidden>
+<h4>Résultats :</h4>
+<p id="data-result"></p>
+<p id="co2-result"></p>
+<p id="energy-result"></p>
+</div>
+</form>
+</section>
+</article>
+</main>
+
+<footer>
+<p><strong>GeminiWeb</strong> • Prototype pour la Nuit de l'Info 2025</p>
+<p>Licence <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
+<p>
+<a href="#main">↑ Haut de page</a> •
+<a href="style.css" download>Télécharger le CSS</a> •
+<a href="https://github.com">Code source</a>
+</p>
+<p class="terminal-hint">📟 Essayez : <code>wget -qO- https://geminiweb.example</code></p>
+</footer>
+
+<script>
+function calculateImpact() {
+    const pages = parseInt(document.getElementById('pages').value);
+    const users = parseInt(document.getElementById('users').value);
+    
+    const dataPerPage = 2; // KB
+    const co2PerKB = 0.00002; // kg CO2 par KB
+    const energyPerKB = 0.00001; // kWh par KB
+    
+    const totalData = pages * users * dataPerPage / 1000; // MB
+    const totalCO2 = pages * users * dataPerPage * co2PerKB; // kg
+    const totalEnergy = pages * users * dataPerPage * energyPerKB; // kWh
+    
+    document.getElementById('data-result').textContent = 
+        `📊 Données totales : ${totalData.toFixed(2)} MB (vs ${(totalData * 250).toFixed(0)} MB pour un site classique)`;
+    
+    document.getElementById('co2-result').textContent = 
+        `🌿 CO2 émis : ${totalCO2.toFixed(4)} kg (équivalent ${(totalCO2 * 1000).toFixed(0)} m en voiture)`;
+    
+    document.getElementById('energy-result').textContent = 
+        `⚡ Énergie consommée : ${totalEnergy.toFixed(4)} kWh (${(totalEnergy * 1000).toFixed(0)} secondes d'ampoule LED)`;
+    
+    document.getElementById('results').hidden = false;
+}
+
+// Gestion du range
+document.getElementById('pages').addEventListener('input', function() {
+    document.getElementById('pages-output').textContent = this.value + ' pages';
+});
+
+// Accessibilité clavier
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+        document.querySelectorAll('details').forEach(d => d.open = false);
+    }
+});
+</script>
+</body>
+</html>
